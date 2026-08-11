@@ -1,0 +1,22 @@
+{
+  "expo": {
+    "name": "Robot GUI",
+    "slug": "robot-gui",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.robotgui.app"
+    },
+    "android": {
+      "package": "com.robotgui.app"
+    },
+    "plugins": [
+      "expo-router"
+    ]
+  }
+}
